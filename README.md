@@ -1,5 +1,4 @@
-
-https://ivop-24.github.io/WEBkurss_I_Paberzs-PX.24/
+https://ivop-24.github.io/WEBkurss\_I\_Paberzs-PX.24/
 
 
 
@@ -62,4 +61,18 @@ N12:
 6\. jo bez latviesu kartosanas burti ar garumzimem atrodas aiz pedeja burta Z alfabetiska seciba
 
 7\. pasu li elementu dzes
+
+
+
+N13:
+
+2\. Ar vienu masivu stradat ir ertak, patur kodu isaku, var drosak un vieglak no viena masiva visu darit nevis no abiem vienlaikus kekskus un tekstu dzest utt.
+
+4\. ar 2 ipasibam, teksts un izdarits
+
+
+
+7.Pazud uz muzu
+
+
 

@@ -1,0 +1,7 @@
+.izdarits.izdarits {
+  text-decoration: line-through;
+  color: gray;
+}
+li span {
+  cursor: pointer;
+}
